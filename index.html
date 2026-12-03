@@ -6,6 +6,15 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Maria Degmair | Marketing & Communications</title>
 <meta name="description" content="Maria Degmair, Marketing & Communications, München. Portfolio, Stationen, Kennzahlen und Kontakt.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maria Degmair | Marketing &amp; Communications">
+<meta property="og:description" content="Marken sichtbar machen. Menschen mitnehmen. Business voranbringen. Portfolio, Kennzahlen, Awards und Presse.">
+<meta property="og:url" content="https://mariadegmair.github.io/">
+<meta property="og:image" content="https://mariadegmair.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mariadegmair.github.io/assets/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -25,7 +34,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 header.top b{font-weight:800;letter-spacing:.02em}
 nav{display:flex;gap:18px;align-items:center;font-size:14px;font-weight:600}
 nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
-.toggle{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer}
+.toggle{border:0;background:#f7e872;color:#14171f;font:inherit;font-weight:800;font-size:13px;padding:7px 14px;border-radius:999px;cursor:pointer;box-shadow:0 1px 0 rgba(0,0,0,.12)}.toggle:hover{background:#f2dd4a}
 .hero{background:var(--dark);color:#eef0f4;padding:72px 0 64px}
 .pill{display:inline-block;border:1px solid #ffffff55;border-radius:999px;padding:6px 16px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#e7ebf0}
 .hero h1{font-size:clamp(40px,8vw,76px);line-height:1.05;margin:22px 0 14px;font-weight:800}
@@ -47,12 +56,12 @@ h2 i{color:#e6c800;font-style:normal}
 .kpi b{display:block;font-size:34px;line-height:1.1;color:var(--accent);font-weight:600;margin-bottom:8px}
 .kpi span{font-size:14px;color:#d4d8e0}.kpi b span{font-size:inherit;color:inherit}
 .tl{display:grid;gap:14px}
-.job{background:var(--card);border-radius:18px;padding:22px;display:grid;grid-template-columns:200px 1fr;gap:8px 28px}
+.job{background:var(--card);border-radius:18px;padding:22px 22px 22px 30px;box-shadow:inset 6px 0 0 #f7e872;display:grid;grid-template-columns:200px 1fr;gap:8px 28px}
 .job .meta small{display:block;color:var(--muted);font-size:13px}
 .job .meta strong{font-size:20px}
 .job h3{margin:0 0 6px;font-size:17px}
 .job p{margin:0 0 6px;color:var(--ink)}
-.job p b{font-weight:700}
+.job p b{font-weight:800;background:#f7e872;color:#14171f;padding:1px 8px;border-radius:6px;font-size:.92em;margin-right:2px}
 @media(max-width:700px){.job{grid-template-columns:1fr}nav a{display:none}}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .card{background:var(--card);border-radius:18px;padding:20px}
@@ -83,6 +92,25 @@ html[lang=en] .dl a.lang-en{display:flex}
 .hero-photo{max-width:380px;justify-self:end;margin-bottom:-64px;border-radius:24px 24px 0 0}
 .contact-grid{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}
 @media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero-photo{justify-self:center;max-width:300px;margin-top:8px}.contact-photo{max-width:260px}}
+
+.callout{background:var(--card);border-radius:14px;padding:16px 20px 16px 26px;box-shadow:inset 6px 0 0 #f7e872;margin:0 0 22px}
+.callout b{font-weight:800;background:#f7e872;color:#14171f;padding:1px 8px;border-radius:6px;font-size:.92em}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.award{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:inset 6px 0 0 #f7e872;display:flex;flex-direction:column}
+.award img{width:100%;height:auto;display:block;aspect-ratio:10/7;object-fit:cover;background:#dfe3ea}
+.award>div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.award small{color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.award h3{margin:0;font-size:17px;line-height:1.3}
+.award p{margin:0;color:var(--muted);font-size:14.5px}
+.award .row{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}
+.press-h{display:inline-block;background:#f7e872;color:#14171f;padding:2px 12px;border-radius:6px;font-size:18px;margin:26px 0 12px;font-weight:800}
+.press-intro{color:var(--muted);max-width:780px;margin:0 0 16px;font-size:15px}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.pcard{background:var(--card);border-radius:14px;padding:14px 16px 14px 22px;box-shadow:inset 5px 0 0 #f7e872;display:flex;flex-direction:column;gap:4px}
+.pcard small{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:10.5px}
+.pcard strong{font-size:15px;line-height:1.35}
+.pcard .row{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.pcard .link{font-size:12px;padding:5px 12px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
@@ -105,8 +133,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 <h1>Maria Degmair<i>.</i></h1>
 <p class="claims lang-de"><span>Marken</span> sichtbar machen. <span>Menschen</span> mitnehmen. <span>Business</span> voranbringen.</p>
 <p class="claims lang-en"><span>Making</span> brands visible. <span>Bringing</span> people together. <span>Driving</span> business forward.</p>
-<p class="lead lang-de">Ich helfe Unternehmen, wirtschaftlich besser zu werden: mehr Inbound-Anfragen, mehr qualifizierte Leads, mehr Neukunden, mehr Sichtbarkeit. 15 Jahre B2B und B2C, vom Hightech-Startup bis zur Industrie-Holding. 12 Jahre in England, Englisch auf Muttersprachniveau. Dazu PRINCE2, Lean Six Sigma Black Belt und Datenschutz. Außerdem im Vertrieb: Pitch, Follow-up, Kundenbindung.</p>
-<p class="lead lang-en">I help companies grow their business: more inbound enquiries, more qualified leads, more new customers, more visibility. Fifteen years in B2B and B2C, from a high-tech start-up to an industrial holding. Twelve years in England, with native-level English. Plus PRINCE2, Lean Six Sigma Black Belt and data protection. Also in sales: pitching, follow-up and customer retention.</p>
+<p class="lead lang-de">Ich helfe Unternehmen, sichtbarer zu werden und wirtschaftlich zu wachsen: mit mehr Inbound-Anfragen, qualifizierten Leads und neuen Kunden. In 15 Jahren B2B und B2C habe ich vom Hightech-Startup bis zur Industrie-Holding Marketing, Kommunikation und Vertrieb zusammengebracht. Zwölf Jahre in England haben mein Englisch auf Muttersprachniveau gebracht. PRINCE2, Lean Six Sigma Black Belt und Datenschutz ergänzen das, damit aus guten Ideen auch saubere Abläufe werden.</p>
+<p class="lead lang-en">I help companies become more visible and grow: more inbound enquiries, qualified leads and new customers. Over fifteen years in B2B and B2C, from a high-tech start-up to an industrial holding, I have brought marketing, communications and sales together. Twelve years in England gave me native-level English. PRINCE2, Lean Six Sigma Black Belt and data protection round it off, so that good ideas turn into clean processes.</p>
 <div class="btns">
 <a class="btn p" href="#download"><span class="lang-de">Portfolio &amp; CV laden</span><span class="lang-en">Download portfolio &amp; CV</span></a>
 <a class="btn s" href="#kontakt"><span class="lang-de">Kontakt aufnehmen</span><span class="lang-en">Get in touch</span></a>
@@ -155,6 +183,36 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 </div>
 </div></section>
 
+<section id="awards" style="padding-top:0"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Auszeichnungen</span><span class="lang-en">Awards</span></p>
+<h2><span class="lang-de">Von Jury und Fachpresse ausgezeichnet</span><span class="lang-en">Recognised by juries and the trade press</span><i>.</i></h2>
+<div class="callout"><span class="lang-de"><b>Ergebnis:</b> +45 % Medienpräsenz und +30 % Inbound-Anfragen bei Toposens, +15 % Neukundenzuwachs beim Bankhaus. <b>Mittel:</b> Award-Kampagnen, die ich durchgeführt habe.</span><span class="lang-en"><b>Result:</b> +45% media presence and +30% inbound enquiries at Toposens, +15% new customer growth at the bank. <b>Means:</b> award campaigns that I ran.</span></div>
+<div class="awards">
+<article class="award"><img src="assets/award_bank.jpg" alt="Bankhaus August Lenz: Hochformat-Bankkarten mit German Innovation Award, German Design Award und Stevie Awards" loading="lazy"><div>
+<small>Bankhaus August Lenz</small>
+<h3><span class="lang-de">Erste Hochformat-Bankkarten für Privatkunden im deutschsprachigen Raum</span><span class="lang-en">The first portrait-format bank cards for private clients in the German-speaking world</span></h3>
+<p>German Design Award 2020 · German Innovation Award 2020 · Stevie Gold <span class="lang-de">und</span><span class="lang-en">and</span> Bronze Award 2019</p>
+<div class="row"><a class="link" href="https://www.augustlenz.de/ueber-uns/unsere-gruppe-mediolanum/auszeichnungen/" target="_blank" rel="noopener"><span class="lang-de">Alle Auszeichnungen ↗</span><span class="lang-en">All awards ↗</span></a><a class="link" href="https://www.youtube.com/watch?v=vWE2fTbPF4o" target="_blank" rel="noopener"><span class="lang-de">Stevie-Video ↗</span><span class="lang-en">Stevie video ↗</span></a></div></div></article>
+<article class="award"><img src="assets/award_logimat.jpg" alt="LogiMAT Daily: Bericht über das Best Product 2023, ECHO ONE von Toposens" loading="lazy"><div>
+<small>ECHO ONE · LogiMAT 2023</small>
+<h3><span class="lang-de">Best Product in der Kategorie Kommissionier-, Förder-, Hebe- und Lagertechnik</span><span class="lang-en">Best Product in the category Order Picking, Conveying, Lifting and Storage Technology</span></h3>
+<p><span class="lang-de">Ausgewählt und ausgezeichnet von der Leitmesse in der Logistikbranche vor großen Key Playern der Industrie.</span><span class="lang-en">Selected and honoured by the leading logistics trade fair, in front of major industry players.</span></p>
+<div class="row"><a class="link" href="https://www.logimat-messe.de/en/press/press-releases-downloads/press-releases/logimat-2023-best-product" target="_blank" rel="noopener"><span class="lang-de">Pressemitteilung ↗</span><span class="lang-en">Press release ↗</span></a></div></div></article>
+<article class="award"><img src="assets/award_ifoy.jpg" alt="Maria Degmair mit dem Team beim IFOY Test Camp 2024 mit der Urkunde" loading="lazy"><div>
+<small>ECHO ONE · IFOY Award 2024</small>
+<h3><span class="lang-de">Finalist beim IFOY Test Camp: Urkunde, Live-Demonstration vor Fachpublikum</span><span class="lang-en">IFOY Test Camp finalist: certificate and live demonstration in front of industry experts</span></h3>
+<p><span class="lang-de">Produkt-Demo vor Fachpublikum und Entscheidern aus den Zielmärkten inklusive Follow-up.</span><span class="lang-en">Product demo in front of industry experts and decision-makers from the target markets, including follow-up.</span></p>
+<div class="row"><a class="link" href="https://www.ifoy.org/en/ifoy-2024/toposens-echo-one/?playlist=0c6b65b&amp;video=1a4c816d" target="_blank" rel="noopener"><span class="lang-de">Zur IFOY-Seite ↗</span><span class="lang-en">IFOY page ↗</span></a></div></div></article>
+</div></div></section>
+<section id="presse" style="padding-top:0"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Presse und Links</span><span class="lang-en">Press and links</span></p>
+<h2><span class="lang-de">Fachmedien und Veranstalter über meine Projekte</span><span class="lang-en">Trade media and organisers on my projects</span><i>.</i></h2>
+<h3 class="press-h">Toposens <span class="lang-de">und</span><span class="lang-en">and</span> Meysens</h3>
+<p class="press-intro"><span class="lang-de">Pressearbeit gehört zu meinem Alltag: In allen Firmen war ich durchgehend auch die Pressekontaktperson. Ich habe die Texte verfasst und die Kontakte zu den Fachjournalisten aufgebaut, deshalb stammen die hier aufgelisteten Artikel von mir, bis auf den LogiMAT- und den LOGISTIK-express-Artikel.</span><span class="lang-en">Press work is part of my daily routine: in every company I was also the press contact throughout. I wrote the texts and built the relationships with trade journalists, so the articles listed here are mine, apart from the LogiMAT and LOGISTIK express articles.</span></p>
+<div class="press"><div class="pcard"><small>IFOY AWARD | 2024</small><strong><span class="lang-de">ECHO ONE im IFOY-Finale</span><span class="lang-en">ECHO ONE in the IFOY final</span></strong><div class="row"><a class="link" href="https://www.ifoy.org/en/ifoy-2024/toposens-echo-one/?playlist=0c6b65b&amp;video=1a4c816d" target="_blank" rel="noopener"><span class="lang-de">Seite ↗</span><span class="lang-en">Page ↗</span></a></div></div><div class="pcard"><small>LOGIMAT | 04/2023</small><strong><span class="lang-de">Best Product 2023</span><span class="lang-en">Best Product 2023</span></strong><div class="row"><a class="link" href="https://www.logimat-messe.de/en/press/press-releases-downloads/press-releases/logimat-2023-best-product" target="_blank" rel="noopener"><span class="lang-de">Pressemitteilung ↗</span><span class="lang-en">Press release ↗</span></a></div></div><div class="pcard"><small>LOGISTIK EXPRESS | 04/2023</small><strong><span class="lang-de">Beste Produkte für die Intralogistik</span><span class="lang-en">Best products for intralogistics</span></strong><div class="row"><a class="link" href="https://www.logistik-express.com/logimat-2023-beste-produkte-fuer-mehr-effizienz-in-der-intralogistik-2/" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>AUVSI | 07/2022</small><strong><span class="lang-de">Marktstart des industrietauglichen 3D-Sensors</span><span class="lang-en">Market launch of the industrial-grade 3D sensor</span></strong><div class="row"><a class="link" href="https://www.auvsi.org/news/toposens-launches-worlds-first-industrial-grade-3d-ultrasonic-collision-avoidance-sensor/" target="_blank" rel="noopener"><span class="lang-de">Pressemitteilung ↗</span><span class="lang-en">Press release ↗</span></a></div></div><div class="pcard"><small>PRESSE CONTROL | 10/2021</small><strong><span class="lang-de">Launch des ECHO ONE Development Kit</span><span class="lang-en">Launch of the ECHO ONE Development Kit</span></strong><div class="row"><a class="link" href="https://www.presse-control.de/2021/10/18/launch-des-toposens-ultrasonic-echolocation-sensor-fuer-3d-kollisionsvermeidung/" target="_blank" rel="noopener"><span class="lang-de">Pressemitteilung ↗</span><span class="lang-en">Press release ↗</span></a></div></div><div class="pcard"><small>CIE | 10/2021</small><strong><span class="lang-de">Launch des Echolocation Sensors</span><span class="lang-en">Launch of the Echolocation Sensor</span></strong><div class="row"><a class="link" href="https://cieonline.co.uk/launch-of-toposens-ultrasonic-echolocation-sensor-for-3d-collision-avoidance/" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>INFINEON | 11/2021</small><strong><span class="lang-de">Neuer 3D-Ultraschallsensor mit XENSIV-Mikrofon</span><span class="lang-en">New 3D ultrasonic sensor with XENSIV microphone</span></strong><div class="row"><a class="link" href="https://www.infineon.com/de/market-news/2021/infpss202111-017" target="_blank" rel="noopener"><span class="lang-de">Deutsch ↗</span><span class="lang-en">German ↗</span></a><a class="link" href="https://www.infineon.com/market-news/2021/infpss202111-017" target="_blank" rel="noopener"><span class="lang-de">English ↗</span><span class="lang-en">English ↗</span></a></div></div><div class="pcard"><small>DEUTSCHER PRESSEINDEX | 04/2023</small><strong><span class="lang-de">Aus Toposens wird Meysens</span><span class="lang-en">Toposens becomes Meysens</span></strong><div class="row"><a class="link" href="https://www.deutscherpresseindex.de/2023/04/05/einen-starken-partner-zur-hand-toposens-gmbh-wird-als-neu-gegruendete-meysens-gmbh-teil-der-mey-industry-gmbh/" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>STRASCHEG CENTER | 03/2022</small><strong><span class="lang-de">Pre-Series-A-Runde abgeschlossen</span><span class="lang-en">Pre-Series A round completed</span></strong><div class="row"><a class="link" href="https://www.sce.de/news-details/high-tech-start-up-toposens-secures-further-investments-for-3d-ultrasonic-collision-avoidance-sensor.html" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>LINKEDIN</small><strong><span class="lang-de">Beitrag zum Award-Gewinn</span><span class="lang-en">Post on the award win</span></strong><div class="row"><a class="link" href="https://de.linkedin.com/posts/mariadegmair_toposens-echoone-awardwinner-activity-7137012771228991488-MXT6" target="_blank" rel="noopener"><span class="lang-de">Beitrag ↗</span><span class="lang-en">Post ↗</span></a></div></div><div class="pcard"><small>LINKEDIN | 2024</small><strong><span class="lang-de">Beitrag zur LogiMAT 2024</span><span class="lang-en">Post on LogiMAT 2024</span></strong><div class="row"><a class="link" href="https://de.linkedin.com/posts/mariadegmair_logimat-logimat2024-bionicsensor-activity-7176280481439571968-zlKI" target="_blank" rel="noopener"><span class="lang-de">Beitrag ↗</span><span class="lang-en">Post ↗</span></a></div></div></div>
+<h3 class="press-h">Bankhaus August Lenz</h3>
+<div class="press"><div class="pcard"><small>FACHMAGAZIN CARDS | 01/2019</small><strong><span class="lang-de">Karten im Hochformat</span><span class="lang-en">Cards in portrait format</span></strong><div class="row"><a class="link" href="https://www.kreditwesen.de/cards/marktberichte/marktnotizen/bankhaus-august-lenz-karten-hochformat-id53578.html" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>MEIN GELD | 05/2019</small><strong><span class="lang-de">Hochkant-Finanzkarte ausgezeichnet</span><span class="lang-en">Portrait-format finance card wins award</span></strong><div class="row"><a class="link" href="https://www.mein-geld-medien.de/lifestyle/hochkant-finanzkarte-ausgezeichnet/" target="_blank" rel="noopener"><span class="lang-de">Artikel ↗</span><span class="lang-en">Article ↗</span></a></div></div><div class="pcard"><small>STEVIE AWARDS | 05/2019</small><strong><span class="lang-de">German Stevie Awards 2019</span><span class="lang-en">German Stevie Awards 2019</span></strong><div class="row"><a class="link" href="https://www.youtube.com/watch?v=vWE2fTbPF4o" target="_blank" rel="noopener"><span class="lang-de">Video ↗</span><span class="lang-en">Video ↗</span></a></div></div><div class="pcard"><small>BANKHAUS AUGUST LENZ</small><strong><span class="lang-de">Alle Auszeichnungen im Überblick</span><span class="lang-en">All awards at a glance</span></strong><div class="row"><a class="link" href="https://www.augustlenz.de/ueber-uns/unsere-gruppe-mediolanum/auszeichnungen/" target="_blank" rel="noopener"><span class="lang-de">Website ↗</span><span class="lang-en">Website ↗</span></a></div></div></div>
+</div></section>
 <section id="video" style="padding-top:0"><div class="wrap">
 <p class="eyebrow"><span class="lang-de">Im Video</span><span class="lang-en">On video</span></p>
 <h2><span class="lang-de">Auftritte, die Gespräche öffnen</span><span class="lang-en">On stage and on camera</span><i>.</i></h2>
