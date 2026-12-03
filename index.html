@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maria Degmair | Marketing & Communications</title>
+<meta name="description" content="Maria Degmair, Marketing & Communications, München. Portfolio, Stationen, Kennzahlen und Kontakt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceef2;--ink:#14171f;--muted:#555c66;--card:#fff;--dark:#14171f;--dark2:#484f5a;--accent:#f7e872;--line:#d9dde4}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1218;--ink:#eef0f4;--muted:#a3abb7;--card:#181c25;--dark:#0b0d12;--dark2:#2a303b;--line:#262c37}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.lang-en{display:none}
+html[lang=en] .lang-de{display:none}
+html[lang=en] .lang-en{display:revert}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+header.top b{font-weight:800;letter-spacing:.02em}
+nav{display:flex;gap:18px;align-items:center;font-size:14px;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.toggle{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer}
+.hero{background:var(--dark);color:#eef0f4;padding:72px 0 64px}
+.pill{display:inline-block;border:1px solid #ffffff55;border-radius:999px;padding:6px 16px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#e7ebf0}
+.hero h1{font-size:clamp(40px,8vw,76px);line-height:1.05;margin:22px 0 14px;font-weight:800}
+.hero h1 i{color:var(--accent);font-style:normal}
+.claims{font-size:clamp(18px,3vw,24px);margin:0 0 26px}
+.claims span{color:var(--accent)}
+.hero p.lead{max-width:640px;color:#c9ced8;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:1px solid transparent}
+.btn.p{background:var(--accent);color:#14171f}
+.btn.s{border-color:#ffffff55;color:#eef0f4}
+.btn:hover{transform:translateY(-1px)}
+section{padding:64px 0}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 6px}
+h2{font-size:clamp(26px,4vw,38px);margin:0 0 28px;font-weight:800;line-height:1.15}
+h2 i{color:#e6c800;font-style:normal}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.kpi{background:var(--dark2);color:#eef0f4;border-radius:18px;padding:20px}
+.kpi b{display:block;font-size:34px;line-height:1.1;color:var(--accent);font-weight:600;margin-bottom:8px}
+.kpi span{font-size:14px;color:#d4d8e0}.kpi b span{font-size:inherit;color:inherit}
+.tl{display:grid;gap:14px}
+.job{background:var(--card);border-radius:18px;padding:22px;display:grid;grid-template-columns:200px 1fr;gap:8px 28px}
+.job .meta small{display:block;color:var(--muted);font-size:13px}
+.job .meta strong{font-size:20px}
+.job h3{margin:0 0 6px;font-size:17px}
+.job p{margin:0 0 6px;color:var(--ink)}
+.job p b{font-weight:700}
+@media(max-width:700px){.job{grid-template-columns:1fr}nav a{display:none}}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border-radius:18px;padding:20px}
+.card small{display:block;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin-bottom:6px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.link{display:inline-block;background:var(--dark2);color:var(--accent);text-decoration:none;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+.edu{margin-top:14px;color:var(--muted);font-size:14px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.dl a{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;background:var(--card);border-radius:18px;padding:18px 20px;font-weight:700}
+.dl a small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.dl a em{font-style:normal;color:#b59f00}
+.contact{background:var(--dark);color:#eef0f4}
+.contact h2 i{color:var(--accent)}
+.contact a{color:var(--accent);font-weight:700}
+.contact p{margin:6px 0}
+footer{padding:26px 0;color:var(--muted);font-size:13px}
+html[lang=de] .dl a.lang-en{display:none}
+html[lang=en] .dl a.lang-de{display:none}
+html[lang=en] .dl a.lang-en{display:flex}
+.chips span span{background:none;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<b>Maria Degmair</b>
+<nav>
+<a href="#zahlen"><span class="lang-de">Zahlen</span><span class="lang-en">Figures</span></a>
+<a href="#weg"><span class="lang-de">Mein Weg</span><span class="lang-en">Career</span></a>
+<a href="#video"><span class="lang-de">Video</span><span class="lang-en">Video</span></a>
+<a href="#download">Download</a>
+<a href="#kontakt"><span class="lang-de">Kontakt</span><span class="lang-en">Contact</span></a>
+<button class="toggle" id="tg" type="button" aria-label="Sprache wechseln / Switch language">DE | EN</button>
+</nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<span class="pill">Marketing &amp; Communications</span>
+<h1>Maria Degmair<i>.</i></h1>
+<p class="claims lang-de"><span>Marken</span> sichtbar machen. <span>Menschen</span> mitnehmen. <span>Business</span> voranbringen.</p>
+<p class="claims lang-en"><span>Making</span> brands visible. <span>Bringing</span> people together. <span>Driving</span> business forward.</p>
+<p class="lead lang-de">Ich helfe Unternehmen, wirtschaftlich besser zu werden: mehr Inbound-Anfragen, mehr qualifizierte Leads, mehr Neukunden, mehr Sichtbarkeit. 15 Jahre B2B und B2C, vom Hightech-Startup bis zur Industrie-Holding. 12 Jahre in England, Englisch auf Muttersprachniveau. Dazu PRINCE2, Lean Six Sigma Black Belt und Datenschutz. Außerdem im Vertrieb: Pitch, Follow-up, Kundenbindung.</p>
+<p class="lead lang-en">I help companies grow their business: more inbound enquiries, more qualified leads, more new customers, more visibility. Fifteen years in B2B and B2C, from a high-tech start-up to an industrial holding. Twelve years in England, with native-level English. Plus PRINCE2, Lean Six Sigma Black Belt and data protection. Also in sales: pitching, follow-up and customer retention.</p>
+<div class="btns">
+<a class="btn p" href="#download"><span class="lang-de">Portfolio &amp; CV laden</span><span class="lang-en">Download portfolio &amp; CV</span></a>
+<a class="btn s" href="#kontakt"><span class="lang-de">Kontakt aufnehmen</span><span class="lang-en">Get in touch</span></a>
+</div>
+</div></div>
+
+<section id="zahlen"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Auf einen Blick</span><span class="lang-en">At a glance</span></p>
+<h2><span class="lang-de">Zahlen, die für sich sprechen</span><span class="lang-en">Figures that speak for themselves</span><i>.</i></h2>
+<div class="kpis">
+<div class="kpi"><b>15</b><span class="lang-de">Jahre Berufserfahrung in B2B und B2C</span><span class="lang-en">years of experience in B2B and B2C</span></div>
+<div class="kpi"><b>€400k</b><span class="lang-de">Budgetverantwortung für eine Holding mit fünf Unternehmen</span><span class="lang-en">budget responsibility for a holding company with five companies</span></div>
+<div class="kpi"><b><span class="lang-de">+70 %</span><span class="lang-en">+70%</span></b><span class="lang-de">Medienpräsenz und Social-Media-Community bei der Mey Group</span><span class="lang-en">media presence and social media community at Mey Group</span></div>
+<div class="kpi"><b><span class="lang-de">bis 20</span><span class="lang-en">up to 20</span></b><span class="lang-de">qualifizierte High-Tech Leads pro Event bei der Mey Group</span><span class="lang-en">qualified high-tech leads per event at Mey Group</span></div>
+<div class="kpi"><b>5</b><span class="lang-de">gewonnene Awards aus von mir geleiteten Kampagnen</span><span class="lang-en">awards won from campaigns that I led</span></div>
+<div class="kpi"><b><span class="lang-de">+45 %</span><span class="lang-en">+45%</span></b><span class="lang-de">Medienpräsenz bei Toposens</span><span class="lang-en">media presence at Toposens</span></div>
+<div class="kpi"><b><span class="lang-de">+40 %</span><span class="lang-en">+40%</span></b><span class="lang-de">qualifizierte Leads (MQLs) bei Toposens</span><span class="lang-en">marketing-qualified leads (MQLs) at Toposens</span></div>
+<div class="kpi"><b><span class="lang-de">+30 %</span><span class="lang-en">+30%</span></b><span class="lang-de">Inbound-Anfragen durch die ECHO-ONE-Awards</span><span class="lang-en">inbound enquiries from the ECHO ONE awards</span></div>
+<div class="kpi"><b><span class="lang-de">+25 %</span><span class="lang-en">+25%</span></b><span class="lang-de">Inbound-Marketing bei Caresonic</span><span class="lang-en">inbound marketing at Caresonic</span></div>
+<div class="kpi"><b><span class="lang-de">+15 %</span><span class="lang-en">+15%</span></b><span class="lang-de">Neukundenzuwachs beim Bankhaus August Lenz</span><span class="lang-en">new customer growth at Bankhaus August Lenz</span></div>
+</div>
+</div></section>
+
+<section id="weg" style="padding-top:0"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Mein Weg</span><span class="lang-en">My career</span></p>
+<h2><span class="lang-de">Vier Stationen, ein roter Faden</span><span class="lang-en">Four roles, one common thread</span><i>.</i></h2>
+<div class="tl">
+<div class="job"><div class="meta"><small>2010 <span class="lang-de">bis</span><span class="lang-en">to</span> 2017 · England</small><strong>Caresonic</strong></div><div>
+<h3>Marketing Executive</h3>
+<p class="lang-de"><b>Ergebnis:</b> mehr Inbound-Anfragen (+25 %) für ein B2B-Unternehmen auf internationalen Märkten.<br><b>Wie:</b> B2B-Marketing aufgebaut: Marke, Budget, Messen, Website, PR, Team. <b>Vertrieb:</b> Lead bis Proof of Concept und Abschluss.</p>
+<p class="lang-en"><b>Result:</b> more inbound enquiries (+25%) for a B2B company in international markets.<br><b>How:</b> built B2B marketing: brand, budget, trade fairs, website, PR, team. <b>Sales:</b> lead to proof of concept and deal closing.</p></div></div>
+<div class="job"><div class="meta"><small>01/2018 <span class="lang-de">bis</span><span class="lang-en">to</span> 09/2020 · <span class="lang-de">München</span><span class="lang-en">Munich</span></small><strong>Bankhaus August Lenz</strong></div><div>
+<h3>Marketing Communications &amp; PR Manager</h3>
+<p class="lang-de"><b>Ergebnis:</b> +15 % Neukundenzuwachs, neues Corporate Design Konzept für Sales Support.<br><b>Wie:</b> Pressekontakt der Bank, innovative Hochformat-Bankkarten lanciert, Award-Kampagnen durchgeführt, Medien-Netzwerk aufgebaut, Web, Social &amp; CI geleitet.</p>
+<p class="lang-en"><b>Result:</b> +15% new customer growth, new corporate design concept for sales support.<br><b>How:</b> bank press contact, launched innovative portrait-format bank cards, ran award campaigns, built a media network, led web, social and corporate identity.</p></div></div>
+<div class="job"><div class="meta"><small>05/2021 <span class="lang-de">bis</span><span class="lang-en">to</span> 02/2024 · <span class="lang-de">München</span><span class="lang-en">Munich</span></small><strong>Toposens <span class="lang-de">und</span><span class="lang-en">and</span> Meysens</strong></div><div>
+<h3>Senior Marketing Manager</h3>
+<p class="lang-de"><b>Ergebnis:</b> +40 % qualifizierte Leads, +45 % Medienpräsenz, +30 % Inbound durch Awards, Pre-Series-A-Runde mitgetragen.<br><b>Wie:</b> Marketing neu aufgebaut: Go-to-Market, Rebranding, Markenschutz (EUIPO), Messen, Awards, Web &amp; Social, PR. <b>Vertrieb:</b> Messe-Pitches, Follow-ups (10+ Termine pro Messe).</p>
+<p class="lang-en"><b>Result:</b> +40% qualified leads, +45% media presence, +30% inbound from the awards, and I helped secure the Pre-Series A round.<br><b>How:</b> rebuilt marketing: go-to-market, rebranding, EUIPO trademarks, trade fairs, awards, web and social, PR. <b>Sales:</b> fair pitches, follow-ups (10+ meetings per fair).</p></div></div>
+<div class="job"><div class="meta"><small>03/2024 <span class="lang-de">bis</span><span class="lang-en">to</span> 06/2025 · <span class="lang-de">München</span><span class="lang-en">Munich</span></small><strong>Mey Group</strong></div><div>
+<h3>Director Marketing &amp; Communications</h3>
+<p class="lang-de"><b>Ergebnis:</b> +70 % Medienpräsenz, bis zu 20 qualifizierte Leads pro Event, ein einheitlicher Auftritt für fünf Unternehmen.<br><b>Wie:</b> Corporate Design gruppenweit neu entwickelt, Messen, Videos, Web &amp; Social, PR. <b>Vertrieb:</b> Messe-Pitches, Kundenbindung (Arthur Bus).</p>
+<p class="lang-en"><b>Result:</b> +70% media presence, up to 20 qualified leads per event, one consistent look for five companies.<br><b>How:</b> new group-wide corporate design, trade fairs, videos, web and social, PR. <b>Sales:</b> trade fair pitches, customer retention (Arthur Bus).</p></div></div>
+</div>
+</div></section>
+
+<section id="video" style="padding-top:0"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Im Video</span><span class="lang-en">On video</span></p>
+<h2><span class="lang-de">Auftritte, die Gespräche öffnen</span><span class="lang-en">On stage and on camera</span><i>.</i></h2>
+<div class="grid3">
+<div class="card"><small>Webinar</small><h3><span class="lang-de">Toposens im Webinar</span><span class="lang-en">Toposens webinar</span></h3><p class="lang-de">Ich stelle das Unternehmen und die Produkte vor.</p><p class="lang-en">I present the company and its products.</p><a class="link" href="https://www.youtube.com/watch?v=JCL_CEEOv-I" target="_blank" rel="noopener"><span class="lang-de">Video ansehen ↗</span><span class="lang-en">Watch video ↗</span></a></div>
+<div class="card"><small>CES 2023, Las Vegas</small><h3><span class="lang-de">Toposens auf dem European Pavilion</span><span class="lang-en">Toposens at the European Pavilion</span></h3><p class="lang-de">Firmenvorstellung auf der CES.</p><p class="lang-en">Company presentation at CES.</p><a class="link" href="https://www.youtube.com/watch?v=s7YRTC7kgr8&amp;t=76s" target="_blank" rel="noopener"><span class="lang-de">Video ansehen ↗</span><span class="lang-en">Watch video ↗</span></a></div>
+<div class="card"><small>IFOY Award 2024</small><h3><span class="lang-de">ECHO ONE beim IFOY Test Camp</span><span class="lang-en">ECHO ONE at the IFOY Test Camp</span></h3><p class="lang-de">Mein Auftritt vor Fachpublikum und Investoren.</p><p class="lang-en">My talk to industry experts and investors.</p><a class="link" href="https://www.ifoy.org/en/ifoy-2024/toposens-echo-one/?playlist=0c6b65b&amp;video=1a4c816d" target="_blank" rel="noopener"><span class="lang-de">Video ansehen ↗</span><span class="lang-en">Watch video ↗</span></a></div>
+<div class="card"><small>HEY Mobility, Hamburg</small><h3><span class="lang-de">Interview auf Englisch</span><span class="lang-en">Interview in English</span></h3><p class="lang-de">Zum Thema Wasserstoffmobilität.</p><p class="lang-en">On hydrogen mobility.</p><a class="link" href="https://www.youtube.com/watch?v=SL5xl4LXV4c" target="_blank" rel="noopener"><span class="lang-de">Video ansehen ↗</span><span class="lang-en">Watch video ↗</span></a></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="eyebrow"><span class="lang-de">Weiterbildung</span><span class="lang-en">Training</span></p>
+<h2><span class="lang-de">Immer weiter gelernt</span><span class="lang-en">Always learning</span><i>.</i></h2>
+<div class="chips"><span>PRINCE2 7 Practitioner</span><span>ITIL 5 Foundation</span><span>Lean Six Sigma Black Belt</span><span>Change Management</span><span><span class="lang-de">DEKRA-Datenschutzbeauftragte</span><span class="lang-en">DEKRA Data Protection Officer</span></span><span>Head of Marketing</span></div>
+<p class="edu">BSc (Hons) International Business &amp; Tourism, Manchester Metropolitan University, 2009, <span class="lang-de">Note 1,8</span><span class="lang-en">grade 1.8</span></p>
+</div></section>
+
+<section id="download" style="padding-top:0"><div class="wrap">
+<p class="eyebrow">Download</p>
+<h2><span class="lang-de">Portfolio und Lebenslauf als PDF</span><span class="lang-en">Portfolio and CV as PDF</span><i>.</i></h2>
+<div class="dl">
+<a class="lang-de" href="assets/CV_Maria_Degmair_DE.pdf" target="_blank" rel="noopener"><span>Lebenslauf (DE)<small>2 Seiten</small></span><em>PDF ↓</em></a>
+<a class="lang-de" href="assets/Portfolio_Kurz_DE.pdf" target="_blank" rel="noopener"><span>Portfolio kurz (DE)<small>7 Seiten</small></span><em>PDF ↓</em></a>
+<a class="lang-de" href="assets/Portfolio_Lang_DE.pdf" target="_blank" rel="noopener"><span>Portfolio ausführlich (DE)<small>33 Seiten</small></span><em>PDF ↓</em></a>
+<a class="lang-en" href="assets/CV_Maria_Degmair_EN.pdf" target="_blank" rel="noopener"><span>CV (EN)<small>2 pages</small></span><em>PDF ↓</em></a>
+<a class="lang-en" href="assets/Portfolio_Short_EN.pdf" target="_blank" rel="noopener"><span>Portfolio, short (EN)<small>7 pages</small></span><em>PDF ↓</em></a>
+<a class="lang-en" href="assets/Portfolio_Full_EN.pdf" target="_blank" rel="noopener"><span>Portfolio, full (EN)<small>33 pages</small></span><em>PDF ↓</em></a>
+</div>
+</div></section>
+
+<section id="kontakt" class="contact"><div class="wrap">
+<p class="eyebrow" style="color:#a3abb7"><span class="lang-de">Kontakt</span><span class="lang-en">Contact</span></p>
+<h2><span class="lang-de">Lassen Sie uns sprechen</span><span class="lang-en">Let’s talk</span><i>.</i></h2>
+<p><span class="lang-de">E-Mail</span><span class="lang-en">Email</span>: <a href="mailto:mariadegmair@gmail.com">mariadegmair@gmail.com</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/mariadegmair" target="_blank" rel="noopener">linkedin.com/in/mariadegmair</a></p>
+<p><span class="lang-de">Ort: München</span><span class="lang-en">Location: Munich</span></p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Maria Degmair</div></footer>
+
+<script>
+(function(){
+var h=document.documentElement,lang=null;
+try{lang=localStorage.getItem('lang')}catch(e){}
+if(!lang){lang=(navigator.language||'de').toLowerCase().indexOf('de')===0?'de':'en'}
+function set(l){h.setAttribute('lang',l);try{localStorage.setItem('lang',l)}catch(e){}}
+set(lang);
+document.getElementById('tg').addEventListener('click',function(){set(h.getAttribute('lang')==='de'?'en':'de')});
+})();
+</script>
+</body>
+</html>
