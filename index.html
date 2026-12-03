@@ -76,6 +76,13 @@ html[lang=de] .dl a.lang-en{display:none}
 html[lang=en] .dl a.lang-de{display:none}
 html[lang=en] .dl a.lang-en{display:flex}
 .chips span span{background:none;padding:0}
+
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero-photo,.contact-photo{width:100%;height:auto;display:block;border-radius:24px;background:#0b0d12}
+.hero{overflow:hidden}
+.hero-photo{max-width:380px;justify-self:end;margin-bottom:-64px;border-radius:24px 24px 0 0}
+.contact-grid{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}
+@media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero-photo{justify-self:center;max-width:300px;margin-top:8px}.contact-photo{max-width:260px}}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
@@ -93,7 +100,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 </div></header>
 
 <main>
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="wrap"><div class="hero-grid"><div class="hero-text">
 <span class="pill">Marketing &amp; Communications</span>
 <h1>Maria Degmair<i>.</i></h1>
 <p class="claims lang-de"><span>Marken</span> sichtbar machen. <span>Menschen</span> mitnehmen. <span>Business</span> voranbringen.</p>
@@ -104,7 +111,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 <a class="btn p" href="#download"><span class="lang-de">Portfolio &amp; CV laden</span><span class="lang-en">Download portfolio &amp; CV</span></a>
 <a class="btn s" href="#kontakt"><span class="lang-de">Kontakt aufnehmen</span><span class="lang-en">Get in touch</span></a>
 </div>
-</div></div>
+</div>
+<img class="hero-photo" src="assets/foto_hero.jpg" alt="Maria Degmair" width="860" height="1118">
+</div></div></div>
 
 <section id="zahlen"><div class="wrap">
 <p class="eyebrow"><span class="lang-de">Auf einen Blick</span><span class="lang-en">At a glance</span></p>
@@ -177,13 +186,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 </div>
 </div></section>
 
-<section id="kontakt" class="contact"><div class="wrap">
+<section id="kontakt" class="contact"><div class="wrap"><div class="contact-grid"><div>
 <p class="eyebrow" style="color:#a3abb7"><span class="lang-de">Kontakt</span><span class="lang-en">Contact</span></p>
 <h2><span class="lang-de">Lassen Sie uns sprechen</span><span class="lang-en">Let’s talk</span><i>.</i></h2>
 <p><span class="lang-de">E-Mail</span><span class="lang-en">Email</span>: <a href="mailto:mariadegmair@gmail.com">mariadegmair@gmail.com</a></p>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/mariadegmair" target="_blank" rel="noopener">linkedin.com/in/mariadegmair</a></p>
 <p><span class="lang-de">Ort: München</span><span class="lang-en">Location: Munich</span></p>
-</div></section>
+</div>
+<img class="contact-photo" src="assets/foto_kontakt.jpg" alt="Maria Degmair" width="860" height="1118" loading="lazy">
+</div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Maria Degmair</div></footer>
 
